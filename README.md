@@ -11,11 +11,15 @@ methods and grind settings for popular hand grinders.
 
 ## Features
 
-- **13 recipes across 12 brew methods:** V60 (Ultimate and 1-cup), Chemex,
+- **20 recipes across 12 brew methods:** V60 (Ultimate and 1-cup), Chemex,
   Kalita Wave, Clever Dripper, drip machine, AeroPress, French press,
   moka pot, espresso, cold brew, Japanese iced pour over and Turkish coffee.
   Each recipe names its source; ones Hoffmann hasn't published directly are
   marked as adaptations.
+- **Philipp Germann's favourites** from
+  [his Mastodon thread](https://mathstodon.xyz/@germannp/116730550559277254):
+  Schwarzkehlchen Chemex, Tanat, Substance, Flower Child and Matt Winton
+  V60s, a competition-style AeroPress and Lance Hedrick's AeroPress soup.
 - **Step-by-step timer:** shows the current step, the scale target for each
   pour and a countdown to the next step, with a haptic + sound cue on each
   step change.

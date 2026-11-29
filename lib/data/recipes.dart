@@ -5,6 +5,9 @@ import '../models/recipe.dart';
 /// follows it and [Recipe.source] names it; the rest are Hoffmann-style
 /// adaptations using the same principles (60 g/L-ish ratios, hot water,
 /// gentle agitation) and say so.
+///
+/// The recipes after the Hoffmann ones are Philipp Germann's favourites
+/// (@germannp@mathstodon.xyz), each crediting its original source.
 const recipes = <Recipe>[
   Recipe(
     id: 'v60-ultimate',
@@ -510,6 +513,300 @@ const recipes = <Recipe>[
             'Pour slowly into a small cup, foam first. Let it settle '
             'for a minute before sipping.',
       ),
+    ],
+  ),
+  Recipe(
+    id: 'chemex-schwarzkehlchen',
+    name: 'Chemex Cup 2018',
+    method: BrewMethod.chemex,
+    source:
+        'Schwarzkehlchen "Chemex Cup 2018", via @germannp on Mastodon',
+    coffeeGrams: 20,
+    waterGrams: 310,
+    waterTempC: 93,
+    grind: GrindSize.mediumCoarse,
+    totalTime: Duration(seconds: 240),
+    summary:
+        'A cool bloom, then hot pulses with two swirls and a lifted '
+        'filter at the end to speed up the drawdown.',
+    steps: [
+      BrewStep(
+        at: Duration.zero,
+        title: 'Cool bloom',
+        detail: 'Pour 50 g of water at 70 °C.',
+        pourTo: 50,
+      ),
+      BrewStep(
+        at: Duration(seconds: 45),
+        title: 'Pour 2',
+        detail: 'Switch to 93 °C water from here on.',
+        pourTo: 120,
+      ),
+      BrewStep(at: Duration(seconds: 60), title: 'Swirl'),
+      BrewStep(at: Duration(seconds: 100), title: 'Pour 3', pourTo: 180),
+      BrewStep(at: Duration(seconds: 150), title: 'Pour 4', pourTo: 240),
+      BrewStep(at: Duration(seconds: 180), title: 'Swirl'),
+      BrewStep(at: Duration(seconds: 200), title: 'Pour 5', pourTo: 310),
+      BrewStep(
+        at: Duration(seconds: 225),
+        title: 'Lift the filter',
+        detail: 'Unfold the filter and lift it slightly for a faster flow.',
+      ),
+      BrewStep(
+        at: Duration(seconds: 240),
+        title: 'Remove the filter',
+        detail: 'Move the filter away from the Chemex.',
+      ),
+    ],
+    tips: [
+      'Rinse the filter thoroughly; Chemex papers can taste odd.',
+      'Original grind: 28 clicks on a Comandante.',
+    ],
+  ),
+  Recipe(
+    id: 'v60-tanat',
+    name: 'Tanat Four Pours',
+    method: BrewMethod.v60,
+    source: 'Tanat Coffee advent calendar, via @germannp on Mastodon',
+    coffeeGrams: 12,
+    waterGrams: 200,
+    waterTempC: 92,
+    grind: GrindSize.medium,
+    totalTime: Duration(seconds: 150),
+    summary:
+        'A quick single cup: four equal pours every 30 seconds. Bright '
+        'and acid forward.',
+    steps: [
+      BrewStep(
+        at: Duration.zero,
+        title: 'Pour 1',
+        detail: 'Pour gently in a spiral for an even bed.',
+        pourTo: 50,
+      ),
+      BrewStep(at: Duration(seconds: 30), title: 'Pour 2', pourTo: 100),
+      BrewStep(at: Duration(seconds: 60), title: 'Pour 3', pourTo: 150),
+      BrewStep(at: Duration(seconds: 90), title: 'Pour 4', pourTo: 200),
+      BrewStep(
+        at: Duration(seconds: 105),
+        title: 'Drawdown',
+        detail: 'Let it drain. Aim for about 2:30, or a stall.',
+      ),
+    ],
+    tips: [
+      'Uses Abaca+ filters.',
+      'Original grind: 1Zpresso ZP6 at 8.',
+    ],
+  ),
+  Recipe(
+    id: 'v60-substance',
+    name: 'Substance Five Pours',
+    method: BrewMethod.v60,
+    source: 'Substance Café, via @germannp on Mastodon',
+    coffeeGrams: 12,
+    waterGrams: 200,
+    waterTempC: 92,
+    grind: GrindSize.mediumFine,
+    totalTime: Duration(seconds: 210),
+    summary:
+        'Fast, agitating pours for more extraction, good for delicate '
+        'coffees. Acid forward.',
+    steps: [
+      BrewStep(
+        at: Duration.zero,
+        title: 'Pour 1',
+        detail: 'Pour in fast circles to stir up the grounds.',
+        pourTo: 30,
+      ),
+      BrewStep(at: Duration(seconds: 30), title: 'Pour 2', pourTo: 70),
+      BrewStep(at: Duration(seconds: 60), title: 'Pour 3', pourTo: 110),
+      BrewStep(at: Duration(seconds: 90), title: 'Pour 4', pourTo: 160),
+      BrewStep(at: Duration(seconds: 120), title: 'Pour 5', pourTo: 200),
+      BrewStep(
+        at: Duration(seconds: 135),
+        title: 'Drawdown',
+        detail: 'Let it drain. Aim for about 3:30.',
+      ),
+    ],
+    tips: [
+      'Uses Abaca or T90 filters.',
+      'Also very good with Sibarist Fast filters and a slightly finer grind.',
+      'Original grind: 1Zpresso ZP6 at 5.',
+    ],
+  ),
+  Recipe(
+    id: 'v60-flower-child',
+    name: 'Flower Child Double Bloom',
+    method: BrewMethod.v60,
+    source: 'Flower Child Coffee, via @germannp on Mastodon',
+    coffeeGrams: 16,
+    waterGrams: 288,
+    waterTempC: 99,
+    grind: GrindSize.mediumFine,
+    totalTime: Duration(seconds: 330),
+    summary:
+        'Two blooms and gentle, low-agitation pours for a cleaner, '
+        'sweeter, less acidic cup.',
+    steps: [
+      BrewStep(
+        at: Duration.zero,
+        title: 'Bloom',
+        detail: 'Pour, stir, and wait until all the water has drained.',
+        pourTo: 50,
+      ),
+      BrewStep(
+        at: Duration(seconds: 60),
+        title: 'Second bloom',
+        detail:
+            'Once the bed has drained, pour another 50 g. Times from here '
+            'are approximate: follow the bed.',
+        pourTo: 100,
+      ),
+      BrewStep(
+        at: Duration(seconds: 105),
+        title: 'Pour 3',
+        detail:
+            'Before it fully drains, pour gently (ideally through a '
+            'Melodrip) so the water above the coffee stays nearly clear.',
+        pourTo: 194,
+      ),
+      BrewStep(
+        at: Duration(seconds: 150),
+        title: 'Pour 4',
+        detail: 'Same gentle pour, up to the full weight.',
+        pourTo: 288,
+      ),
+      BrewStep(
+        at: Duration(seconds: 180),
+        title: 'Tap and drawdown',
+        detail:
+            'Tap the dripper a few times to settle the grounds, then let '
+            'it drain. Expect 5 minutes or more.',
+      ),
+    ],
+    tips: [
+      'Uses T92 filters.',
+      'Original grind: 1Zpresso ZP6 or Pietro P80 at 5.',
+    ],
+  ),
+  Recipe(
+    id: 'v60-winton',
+    name: 'Five-Pour V60',
+    method: BrewMethod.v60,
+    source: 'Matt Winton (HARIO), via @germannp on Mastodon',
+    coffeeGrams: 20,
+    waterGrams: 300,
+    waterTempC: 93,
+    grind: GrindSize.coarse,
+    totalTime: Duration(seconds: 210),
+    summary:
+        'Five equal pours, each after the last has drained, for a '
+        'stronger, less watery cup.',
+    steps: [
+      BrewStep(at: Duration.zero, title: 'Pour 1', pourTo: 60),
+      BrewStep(
+        at: Duration(seconds: 35),
+        title: 'Pour 2',
+        detail: 'Wait for the dripping to stop before each pour.',
+        pourTo: 120,
+      ),
+      BrewStep(at: Duration(seconds: 70), title: 'Pour 3', pourTo: 180),
+      BrewStep(at: Duration(seconds: 105), title: 'Pour 4', pourTo: 240),
+      BrewStep(at: Duration(seconds: 140), title: 'Pour 5', pourTo: 300),
+      BrewStep(
+        at: Duration(seconds: 160),
+        title: 'Drawdown',
+        detail: 'Let it drain. Aim to finish around 3:30.',
+      ),
+    ],
+    tips: [
+      'Uses Hario or T90 filters.',
+      'Pour times are a guide; wait for the bed to drain each time.',
+      'Raise the dose if you like it stronger.',
+    ],
+  ),
+  Recipe(
+    id: 'aeropress-competition',
+    name: 'Inverted Competition AeroPress',
+    method: BrewMethod.aeropress,
+    source: 'Classic AeroPress championship style, via @germannp on Mastodon',
+    coffeeGrams: 35,
+    waterGrams: 200,
+    waterTempC: 90,
+    grind: GrindSize.coarse,
+    totalTime: Duration(seconds: 120),
+    summary:
+        'A strong inverted concentrate, then diluted. Easy, forgiving, '
+        'and suits darker roasts.',
+    steps: [
+      BrewStep(
+        at: Duration.zero,
+        title: 'Add water',
+        detail: 'With the AeroPress inverted, pour 100 g of 90 °C water.',
+        pourTo: 100,
+      ),
+      BrewStep(
+        at: Duration(seconds: 10),
+        title: 'Stir',
+        detail: 'Stir thoroughly.',
+      ),
+      BrewStep(
+        at: Duration(seconds: 25),
+        title: 'Cap and purge',
+        detail:
+            'Screw on the cap and press out the remaining air until the '
+            'filter is wet.',
+      ),
+      BrewStep(
+        at: Duration(seconds: 60),
+        title: 'Flip and press',
+        detail: 'Flip onto your cup and press slowly.',
+      ),
+      BrewStep(
+        at: Duration(seconds: 100),
+        title: 'Dilute',
+        detail: 'Add another 100 g of water to the concentrate.',
+        pourTo: 200,
+      ),
+    ],
+    tips: ['Measurements can be eyeballed; great for travel and outdoors.'],
+  ),
+  Recipe(
+    id: 'aeropress-soup',
+    name: 'AeroPress Soup',
+    method: BrewMethod.aeropress,
+    source: 'Lance Hedrick, via @germannp on Mastodon',
+    coffeeGrams: 20,
+    waterGrams: 100,
+    waterTempC: 96,
+    grind: GrindSize.fine,
+    totalTime: Duration(seconds: 90),
+    summary:
+        'Espresso-ratio filter coffee: a tamped puck between two papers, '
+        'pressed through very slowly.',
+    steps: [
+      BrewStep(
+        at: Duration.zero,
+        title: 'Add water and press slowly',
+        detail:
+            'Pour 50–100 g of 96 °C water and immediately start pushing it '
+            'very slowly through the puck.',
+        pourTo: 100,
+      ),
+      BrewStep(
+        at: Duration(seconds: 30),
+        title: 'Press faster',
+        detail:
+            'Once the whole filter is dripping, push the clear water a '
+            'little faster.',
+      ),
+    ],
+    tips: [
+      'Before brewing: screw a paper filter into the cap, add the coffee, '
+          'put a second paper on top, push it down with the plunger and tamp. '
+          'Remove the plunger and press the top filter onto the bed with a '
+          'paddle or spoon.',
+      'The right grind is roughly where it starts dripping as soon as water '
+          'is added. Original grind: about 2.5 on a 1Zpresso ZP6.',
     ],
   ),
 ];
