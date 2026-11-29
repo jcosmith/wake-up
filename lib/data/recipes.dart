@@ -519,8 +519,7 @@ const recipes = <Recipe>[
     id: 'chemex-schwarzkehlchen',
     name: 'Chemex Cup 2018',
     method: BrewMethod.chemex,
-    source:
-        'Schwarzkehlchen "Chemex Cup 2018", via @germannp on Mastodon',
+    source: 'Schwarzkehlchen "Chemex Cup 2018", via @germannp on Mastodon',
     coffeeGrams: 20,
     waterGrams: 310,
     waterTempC: 93,
@@ -592,10 +591,7 @@ const recipes = <Recipe>[
         detail: 'Let it drain. Aim for about 2:30, or a stall.',
       ),
     ],
-    tips: [
-      'Uses Abaca+ filters.',
-      'Original grind: 1Zpresso ZP6 at 8.',
-    ],
+    tips: ['Uses Abaca+ filters.', 'Original grind: 1Zpresso ZP6 at 8.'],
   ),
   Recipe(
     id: 'v60-substance',
