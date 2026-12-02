@@ -25,7 +25,8 @@ jobs:
           cache: true
 
       - run: flutter pub get
-      - run: flutter analyze
+      # Deprecation infos from newer Flutter releases should not block a build.
+      - run: flutter analyze --no-fatal-infos
       - run: flutter test
       - run: flutter build apk --release
 
